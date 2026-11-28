@@ -1,4 +1,4 @@
-# Lutron Athena/Vive (LEAP API) - Version 2.2.0.BETA7
+# Lutron Athena/Vive (LEAP API) - Version 2.2.0.BETA9
 
 
 <h2>Module Summary</h2>
@@ -13,8 +13,11 @@ Please refer to the <em>Associate</em> action documentation below.</br></p>
 
 
 <h3>Release Notes</h3>
-<h4>Version 2.2 (Beta 7)</h4>
+<h4>Version 2.2 (Beta 9)</h4>
 <ul>
+<li>Adds instance property <i>Enable zones</i></li>
+<li>LEAP processing improvements</li>
+<li>Fixes trigger <i>Zone: New</i></li>
 <li><b>Conditions now expect values, previously these only expected variable index</b></li>
 <li>Increased maximum allowable LEAP ID to 999,999,999</li>
 <li>Clears local cache on Lutron Ethernet bridge project change</li>
@@ -75,6 +78,9 @@ Please refer to the <em>Associate</em> action documentation below.</br></p>
 <p><em>Minor point releases (eg. 1.1.x) will be for small fixes and may not be listed here.</em></p>
 <h2>Operation</h2>
 <h3>Instance Properties</h3>
+<p>Checking <em>Enable zones</em> will enable zone support.<br/>
+If unchecked then zones will not be enumerated from the Lutron ethernet bridge, and zone related triggers will not fire.<br/>
+<em>For larger projects it is advised for performance reasons that remains unchecked</em></p>
 <p>Checking the <em>Auto reconnect</em> checkbox will instruct the module to automatically reconnect to the Ethernet bridge in the event of an unexpected disconnection.</p>
 <p>Checking the <em>Extended Logging</em> checkbox will provide more detailed log messages.</p>
 
