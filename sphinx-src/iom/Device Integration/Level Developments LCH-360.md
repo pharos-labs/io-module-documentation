@@ -1,4 +1,4 @@
-# Level Developments LCH-360 - Version 2.1.0
+# Level Developments LCH-360 - Version 2.1.1
 
 [//]: # (THIS IS WHAT A COMMENT LOOKS LIKE)
 
@@ -19,8 +19,9 @@ If you encounter any issues with this module, or have any feedback regarding its
 
 ### Release Notes
 
-#### Version 2.1
+#### Version 2.1.1
 * Improved serial buffer management
+* Added *Invert Value* instance property
 
 #### Version 2.0
 
@@ -63,6 +64,9 @@ The *Offset* parameter allows the specification of a constant angle offset from 
 Whenever smooth image rotation is key, it is possible to dial in the *Maximum Forward Step* and *Maximum Backward Step* possible in degrees for each new value received from the LCH-360. The default value is 180 degrees which allows any new value received from the LCH-360 to be accepted. These parameters also ensure that any momentary anomalous value that could be received is prevented from causing an image rotation to flicker or back track in an undesirable manner.
 
 **NOTE** that the *Maximum Forward Step* and *Maximum Backward Step* are **advanced** Instance Properties that will require fine tuning to make them perform as desired, especially when working with small angle margins. It is also worth taking extra care in such a situation that if the installation is knocked in a way that advances the degrees by a value greater than the maximum step values, then it will be out of sync and would need to be reset.
+
+Checking *Invert Value* will invert the angle returned by the trigger *Angle Input*.\
+This can be used, for example, if the sensor is installed in an inverted position.
 
 ### Triggers
 

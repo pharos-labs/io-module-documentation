@@ -69,7 +69,7 @@
      - 2.5.0
    * - Device Integration
      - :doc:`Level Developments LCH-360<iom/Device Integration/Level Developments LCH-360>`
-     - 2.1.0
+     - 2.1.1
      - Receives angle data from the Level Developments LCH-360 Single Axis Inclinometer
      - 2.6.0
    * - Device Integration
